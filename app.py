@@ -8,7 +8,7 @@ from flask import Flask, render_template, request
 app = Flask(__name__)
 CSV_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "submissions.csv")
 
-
+# Validation function
 def validate(form):
     errors = {}
     fields = {}
